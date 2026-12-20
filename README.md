@@ -2,7 +2,7 @@
   <img src="./staz.gif" alt="STAZ ASCII animation" width="420" />
 </p>
 
-<h3 align="center">staz</h3>
+<h3 align="center">>_<</h3>
 <p align="center">
-  <a href="https://ynstaz.github.io/tulip-bouquet/">staz.exe</a>
+  <a href="https://ynstaz.github.io/tulip-bouquet/">for you.exe</a>
 </p>
