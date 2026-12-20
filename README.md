@@ -4,5 +4,5 @@
 
 <h3 align="center">staz</h3>
 <p align="center">
-  <a href="https://ynstaz.github.io/tulip-bouquet/">bloom.exe</a>
+  <a href="https://ynstaz.github.io/tulip-bouquet/">staz.exe</a>
 </p>
